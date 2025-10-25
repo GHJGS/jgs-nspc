@@ -26,22 +26,6 @@ export default function HeroSection() {
                data-testid="text-affiliation">
               Proudly Affiliated with the World Pickleball Association
             </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-slide-up" 
-                 style={{ animationDelay: '0.6s' }}>
-              <div className="inline-flex items-center gap-2 text-accent font-bold text-lg">
-                <ChevronRight className="w-5 h-5 drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]" />
-                <span className="drop-shadow-[0_2px_3px_rgba(0,0,0,0.4)]" style={{
-                  textShadow: '1px 1px 2px rgba(0,0,0,0.5), -1px -1px 2px rgba(0,0,0,0.3)'
-                }}>Open Daily</span>
-              </div>
-              <div className="inline-flex items-center gap-2 text-accent font-bold text-lg">
-                <ChevronRight className="w-5 h-5 drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]" />
-                <span className="drop-shadow-[0_2px_3px_rgba(0,0,0,0.4)]" style={{
-                  textShadow: '1px 1px 2px rgba(0,0,0,0.5), -1px -1px 2px rgba(0,0,0,0.3)'
-                }}>All Levels Welcome</span>
-              </div>
-            </div>
           </div>
           
           <div className="flex-1 grid grid-cols-2 gap-4 max-w-md animate-fade-in" style={{ animationDelay: '0.8s' }}>
