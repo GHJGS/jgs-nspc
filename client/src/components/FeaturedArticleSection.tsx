@@ -19,19 +19,19 @@ export default function FeaturedArticleSection() {
           </p>
         </div>
 
-        <div className="relative group cursor-pointer animate-fade-in" onClick={handleArticleClick}>
-          <div className="overflow-hidden rounded-2xl shadow-xl">
+        <div className="relative group cursor-pointer animate-fade-in overflow-hidden rounded-2xl shadow-xl" onClick={handleArticleClick}>
+          <div className="relative">
             <img 
               src={articleImage} 
               alt="North Shore Living Article - Pickleball Fever Hits Primrose Park" 
               className="w-full h-auto transform transition-transform duration-500 group-hover:scale-105"
               data-testid="img-article"
             />
-          </div>
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl pointer-events-none" />
-          <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-            <p className="text-2xl font-heading font-bold mb-2">Pickleball Fever Hits Primrose Park</p>
-            <p className="text-lg opacity-90">Click to read the full article</p>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+            <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+              <p className="text-2xl font-heading font-bold mb-2 drop-shadow-lg">Pickleball Fever Hits Primrose Park</p>
+              <p className="text-lg opacity-90 drop-shadow-md">Click to read the full article</p>
+            </div>
           </div>
         </div>
 

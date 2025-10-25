@@ -70,18 +70,28 @@ export default function CoachingCertification() {
           </div>
 
           <div className="relative animate-fade-in" style={{ animationDelay: '0.4s' }}>
-            <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl p-8">
-              <div className="text-center">
-                <Youtube className="w-20 h-20 text-destructive mx-auto mb-4" />
-                <p className="text-2xl font-heading font-bold mb-2">Learn Online</p>
-                <p className="text-muted-foreground mb-4">
-                  Free training videos and tips
-                </p>
-                <div className="text-4xl font-heading font-bold text-primary">
-                  @AussieJohnG
+            <a 
+              href="https://www.youtube.com/@AussieJohnG" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="block group cursor-pointer"
+            >
+              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl p-8 hover-elevate transition-all duration-300 group-hover:from-primary/15 group-hover:to-accent/15">
+                <div className="text-center">
+                  <Youtube className="w-20 h-20 text-destructive mx-auto mb-4 group-hover:scale-110 transition-transform duration-300" />
+                  <p className="text-2xl font-heading font-bold mb-2">Learn Online</p>
+                  <p className="text-muted-foreground mb-4">
+                    Free training videos and tips
+                  </p>
+                  <div className="text-4xl font-heading font-bold text-primary group-hover:text-primary/90">
+                    @AussieJohnG
+                  </div>
+                  <p className="mt-3 text-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity">
+                    Click to visit channel →
+                  </p>
                 </div>
               </div>
-            </div>
+            </a>
           </div>
         </div>
       </div>
