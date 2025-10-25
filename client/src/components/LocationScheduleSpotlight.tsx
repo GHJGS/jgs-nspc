@@ -5,25 +5,6 @@ export default function LocationScheduleSpotlight() {
   return (
     <section className="py-16 px-4 bg-secondary text-secondary-foreground" data-testid="section-spotlight">
       <div className="max-w-6xl mx-auto">
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 mb-8">
-          <div className="text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 text-accent font-bold text-lg">
-              <ChevronRight className="w-5 h-5 drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]" />
-              <span className="drop-shadow-[0_2px_3px_rgba(0,0,0,0.4)]" style={{
-                textShadow: '1px 1px 2px rgba(0,0,0,0.5), -1px -1px 2px rgba(0,0,0,0.3)'
-              }}>Open Daily</span>
-            </div>
-          </div>
-          <div className="text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 text-accent font-bold text-lg">
-              <ChevronRight className="w-5 h-5 drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]" />
-              <span className="drop-shadow-[0_2px_3px_rgba(0,0,0,0.4)]" style={{
-                textShadow: '1px 1px 2px rgba(0,0,0,0.5), -1px -1px 2px rgba(0,0,0,0.3)'
-              }}>All Levels Welcome</span>
-            </div>
-          </div>
-        </div>
-
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
           {/* Location Block */}
           <div className="animate-slide-up text-center">
