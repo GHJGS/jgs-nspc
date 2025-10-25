@@ -1,0 +1,112 @@
+Please generate a clean, professional, and visually engaging "Coming Soon" webpage for the North Shore Pickleball Club. The purpose is to build anticipation for the **website launch** — not the physical launch of the club (which is already open).
+
+Here are the key requirements for the page:
+
+---
+
+### 🌐 SECTION 1: “Website Coming Soon” Banner (Top of Page)
+- Place a centered banner or notification bar at the top that says:
+  **"Website Coming Soon — Stay Tuned!"**
+- Use modern, readable font.
+- Consider a subtle background highlight or soft divider to differentiate it from the main content.
+
+---
+
+### 🏓 SECTION 2: Logo and Club Identity
+- Center and prominently display the club’s logo (use the uploaded file titled:  
+  **`WPA LOGO - World Pickleball Association.png`**).
+- Below the logo, include the official name:
+  **North Shore Pickleball Club**
+- Optional subtitle:  
+  *Proudly Affiliated with the World Pickleball Association (WPA)*
+
+---
+
+### 📍 SECTION 3: Club Details and Offerings
+Pull and format the key information from the uploaded Notepad file (**North Shore Pickleball Club Info.txt**) into a well-structured section using icons or bullet blocks where applicable.
+
+Organize like this:
+
+• **📍 Location:**  
+  *Warrimoo Oval Tennis & Pickleball Courts*  
+  161 Warrimoo Avenue, St Ives Chase  
+  Sydney, NSW 2075, Australia
+
+• **📅 Schedule:**  
+  *Recreation Drop-in Play:*  
+  - Daily: 8–10am, 10am–12pm, 5–7pm, 7–9pm  
+  - Monday through Sunday  
+
+• **🎾 Court Features:**  
+  - Nets, balls, and beginner paddles supplied  
+  - Max 4 per court = No waiting  
+  - No partner required  
+  - Separate courts by skill level: Beginner, Intermediate, Advanced, Tournament
+
+• **💲Pricing:**  
+  - $20 per 2-hour session per person  
+  - Discounted monthly memberships available
+
+• **📧 Bookings & Enquiries:**  
+  - Email: info@worldpickleballassociation.com  
+  - SMS: 0490 109 334 (John Gill)
+
+---
+
+### 🧑‍🏫 SECTION 4: Coaching & Certifications
+• **Private and group coaching** available with Certified Coach & WPA President John Gill  
+• **WPA Instructor Certification Course** also offered  
+• Coaching reference: [YouTube Channel](https://www.youtube.com/@AussieJohnG)
+
+---
+
+### 📰 SECTION 5: Featured Article + Call-to-Action
+Display the image titled:  
+**`North Shore Living ARTICLE - Pickleball Fever Hits Primrose Park.png`**  
+Use it as a clickable **visual link** to this external article:  
+🔗 https://northsydneyliving.com.au/pickleball-fever-hits-primrose-park/
+
+• Add a text caption or button beneath the image:  
+  **“Read the Article – Pickleball Fever Hits Primrose Park”**
+
+---
+
+### 📣 SECTION 6: Stay Connected
+Encourage visitors to check back soon for:
+- Online registration
+- Tournament updates
+- Member news & events
+
+Include optional “Join Mailing List” section if easy to mockup.
+
+---
+
+### 🎨 STYLE / DESIGN NOTES
+- Use a vibrant and friendly pickleball-oriented color palette (e.g., soft blues, yellows, greens)
+- Use clean, mobile-friendly layout
+- Fonts: Sans-serif, rounded or playful, yet professional
+- Background can be a solid color, gradient, or subtle pattern
+
+---
+
+### 🧠 VIRTUAL FOCUS GROUPS: AUDIENCE INSIGHTS
+Please structure the content and tone to appeal to three core visitor types:
+
+1. **Young Adults (18–34)** – Energetic, fun-driven, possibly new to pickleball
+   - Emphasize social play, intro sessions, gear provided
+
+2. **Families & Mid-Life Adults (35–59)** – Looking for quality recreation, local fun
+   - Highlight coaching, community, and flexible schedules
+
+3. **Seniors (60+)** – Active lifestyle, health-conscious, prefer organized & easy booking
+   - Focus on court availability, no-wait play, and simplicity
+
+Please reflect these considerations in visual layout, word choice, and user flow.
+
+---
+
+### 🧾 OUTPUT FORMAT
+Generate this as a single-page HTML + CSS file. All visual elements (e.g., placeholder for logo, article image) should have HTML `img` tags pointing to the filenames uploaded.
+
+Do **not** include any JavaScript unless required for layout. You may include basic CSS within a `<style>` tag in the `<head>` section.
+
