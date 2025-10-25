@@ -12,7 +12,7 @@ export default function Home() {
     <div className="min-h-screen bg-background">
       <ComingSoonBanner />
       <HeroSection />
-      <div className="pb-8 px-4 bg-background">
+      <div className="pb-2 px-4 bg-background">
         <div className="max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
             <div className="text-center">
