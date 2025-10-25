@@ -1,0 +1,53 @@
+import { Button } from "@/components/ui/button";
+import { ExternalLink } from "lucide-react";
+import articleImage from "@assets/North Shore Living ARTICLE - Pickleball Fever Hits Primrose Park_1761357169830.png";
+
+export default function FeaturedArticleSection() {
+  const handleArticleClick = () => {
+    window.open('https://northsydneyliving.com.au/pickleball-fever-hits-primrose-park/', '_blank', 'noopener,noreferrer');
+  };
+
+  return (
+    <section className="py-16 md:py-20 px-4 bg-gradient-to-b from-muted/30 to-background" data-testid="section-article">
+      <div className="max-w-6xl mx-auto">
+        <div className="text-center mb-8">
+          <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
+            Featured in <span className="text-primary">North Shore Living</span>
+          </h2>
+          <p className="text-lg text-muted-foreground">
+            Read about the pickleball phenomenon sweeping Sydney
+          </p>
+        </div>
+
+        <div className="relative group cursor-pointer animate-fade-in" onClick={handleArticleClick}>
+          <div className="overflow-hidden rounded-2xl shadow-xl">
+            <img 
+              src={articleImage} 
+              alt="North Shore Living Article - Pickleball Fever Hits Primrose Park" 
+              className="w-full h-auto transform transition-transform duration-500 group-hover:scale-105"
+              data-testid="img-article"
+            />
+          </div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl pointer-events-none" />
+          <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+            <p className="text-2xl font-heading font-bold mb-2">Pickleball Fever Hits Primrose Park</p>
+            <p className="text-lg opacity-90">Click to read the full article</p>
+          </div>
+        </div>
+
+        <div className="text-center mt-8">
+          <Button 
+            variant="default" 
+            size="lg"
+            onClick={handleArticleClick}
+            data-testid="button-read-article"
+            className="hover-elevate active-elevate-2"
+          >
+            <ExternalLink className="w-5 h-5 mr-2" />
+            Read Full Article
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}

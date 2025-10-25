@@ -2,13 +2,13 @@ import { Sparkles } from "lucide-react";
 
 export default function ComingSoonBanner() {
   return (
-    <div className="sticky top-0 z-50 bg-primary text-primary-foreground py-3 px-4 border-b border-primary-border" data-testid="banner-coming-soon">
-      <div className="max-w-6xl mx-auto flex items-center justify-center gap-2">
-        <Sparkles className="w-5 h-5" />
-        <p className="text-sm md:text-base font-heading font-semibold">
+    <div className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-primary via-accent to-primary bg-[length:200%_100%] animate-gradient text-white py-4 px-4 shadow-lg" data-testid="banner-coming-soon">
+      <div className="max-w-6xl mx-auto flex items-center justify-center gap-3">
+        <Sparkles className="w-5 h-5 md:w-6 md:h-6 animate-sparkle text-accent-foreground" />
+        <p className="text-base md:text-lg font-heading font-bold tracking-wide">
           Website Coming Soon — Stay Tuned!
         </p>
-        <Sparkles className="w-5 h-5" />
+        <Sparkles className="w-5 h-5 md:w-6 md:h-6 animate-sparkle text-accent-foreground" style={{ animationDelay: '1s' }} />
       </div>
     </div>
   );
