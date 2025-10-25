@@ -86,31 +86,10 @@ export default function Footer() {
               Get the latest news, tournament updates, and special offers delivered to your inbox.
             </p>
             
-            {subscribed ? (
-              <div className="bg-accent/20 text-accent px-4 py-3 rounded-lg mb-6">
-                <p className="font-semibold text-center">Thanks for subscribing!</p>
-              </div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-3 mb-6">
-                <Input
-                  type="email"
-                  placeholder="your.email@example.com"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  required
-                  className="bg-white/10 border-white/20 text-secondary-foreground placeholder:text-secondary-foreground/60"
-                  data-testid="input-footer-email"
-                />
-                <Button 
-                  type="submit" 
-                  variant="default"
-                  className="w-full bg-accent text-accent-foreground hover:bg-accent/90"
-                  data-testid="button-footer-subscribe"
-                >
-                  Subscribe to Newsletter
-                </Button>
-              </form>
-            )}
+            <div className="bg-accent/20 px-4 py-8 rounded-lg mb-6 text-center">
+              <p className="text-lg font-semibold text-accent mb-2">Newsletter Signup</p>
+              <p className="text-sm opacity-80">Coming Soon</p>
+            </div>
 
             <div className="space-y-2">
               <a 

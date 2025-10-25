@@ -62,7 +62,8 @@ export default function CoachingCertification() {
                 variant="outline" 
                 size="lg"
                 data-testid="button-book-coaching"
-                className="hover-elevate active-elevate-2"
+                className="hover-elevate active-elevate-2 cursor-default"
+                style={{ cursor: 'default' }}
               >
                 Call or Text to Book Coaching
               </Button>
