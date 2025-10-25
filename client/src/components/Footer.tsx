@@ -66,7 +66,7 @@ export default function Footer() {
                 <Phone className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
                 <a href="tel:0490109334" className="hover:text-accent transition-colors">
                   <p className="font-medium">0490 109 334</p>
-                  <p className="text-sm opacity-80">Call/SMS John Gill</p>
+                  <p className="text-sm opacity-80">Call or text John Gill</p>
                 </a>
               </div>
 
