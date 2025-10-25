@@ -55,14 +55,16 @@ export default function ClubFeaturesSection() {
           {features.map((feature, index) => (
             <Card 
               key={index} 
-              className="p-6 hover-elevate active-elevate-2 animate-slide-up"
+              className="p-6 hover-elevate active-elevate-2 animate-slide-up border-2 border-border/50 text-center flex flex-col items-center"
               style={{ animationDelay: `${index * 0.1}s` }}
               data-testid={`card-feature-${index}`}
             >
               <feature.icon className="w-10 h-10 text-primary mb-4" />
               <h3 className="text-xl font-heading font-bold mb-2">{feature.title}</h3>
               <p className="text-muted-foreground mb-3">{feature.description}</p>
-              <p className="text-sm font-semibold text-accent">{feature.highlight}</p>
+              <p className="text-sm font-semibold text-accent drop-shadow-[0_1px_2px_rgba(0,0,0,0.3)]" style={{
+                textShadow: '1px 1px 2px rgba(0,0,0,0.3)'
+              }}>{feature.highlight}</p>
             </Card>
           ))}
         </div>
