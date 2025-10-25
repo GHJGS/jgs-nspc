@@ -64,7 +64,7 @@ export default function CoachingCertification() {
                 data-testid="button-book-coaching"
                 className="hover-elevate active-elevate-2"
               >
-                Book a Coaching Session
+                Call or Text to Book Coaching
               </Button>
             </div>
           </div>

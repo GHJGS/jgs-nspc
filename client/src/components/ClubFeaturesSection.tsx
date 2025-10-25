@@ -62,9 +62,9 @@ export default function ClubFeaturesSection() {
               <feature.icon className="w-10 h-10 text-primary mb-4" />
               <h3 className="text-xl font-heading font-bold mb-2">{feature.title}</h3>
               <p className="text-muted-foreground mb-3">{feature.description}</p>
-              <p className="text-sm font-semibold text-accent drop-shadow-[0_1px_2px_rgba(0,0,0,0.3)]" style={{
-                textShadow: '1px 1px 2px rgba(0,0,0,0.3)'
-              }}>{feature.highlight}</p>
+              <p className="text-sm font-semibold bg-accent/20 text-accent-foreground px-3 py-1 rounded-full inline-block">
+                {feature.highlight}
+              </p>
             </Card>
           ))}
         </div>
