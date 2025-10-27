@@ -13,7 +13,7 @@ export async function getUncachableResendClient() {
   };
 }
 
-// Beautiful HTML email template for subscriber confirmation - elevated design
+// Beautiful HTML email template for subscriber confirmation - ne plus ultra design
 export function getSubscriberEmailHTML(email: string): string {
   return `
 <!DOCTYPE html>
@@ -22,11 +22,8 @@ export function getSubscriberEmailHTML(email: string): string {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Welcome to North Shore Pickleball Club</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
-  </style>
 </head>
-<body style="margin: 0; padding: 0; font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; background-color: #f0f5fb;">
+<body style="margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; background-color: #f0f5fb;">
   <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
     <!-- Pre-header text for email clients -->
     <div style="display: none; max-height: 0; overflow: hidden; mso-hide: all;">
@@ -70,7 +67,7 @@ export function getSubscriberEmailHTML(email: string): string {
       
       <!-- Personal welcome -->
       <p style="color: #4a5568; font-size: 16px; margin-bottom: 30px; line-height: 1.7;">
-        G'day and welcome! We're absolutely thrilled to have you join Sydney's friendliest and most vibrant pickleball community. Whether you're picking up a paddle for the first time or you're a seasoned player, you've found your home court.
+        G'day and welcome! We're absolutely thrilled to have you join Sydney's friendliest and most vibrant pickleball community at North Shore Pickleball Club. Whether you're picking up a paddle for the first time or you're a seasoned player, you've found your home court.
       </p>
       
       <!-- Three-column benefits for all demographics -->
@@ -210,11 +207,8 @@ export function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTi
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>New Newsletter Subscriber</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
-  </style>
 </head>
-<body style="margin: 0; padding: 0; font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; background-color: #f4f7fb;">
+<body style="margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; background-color: #f4f7fb;">
   <div style="max-width: 700px; margin: 20px auto;">
     <!-- Admin Notification -->
     <div style="background-color: #ffffff; border-radius: 8px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); margin-bottom: 30px;">

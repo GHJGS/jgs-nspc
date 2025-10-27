@@ -35,10 +35,22 @@ export async function registerRoutes(app: Express): Promise<Server> {
         html: welcomeEmailHTML,
       });
 
+      // Add subscriber to Resend Audience (for broadcast capability)
+      try {
+        await resend.contacts.create({
+          email: email,
+          audienceId: process.env.RESEND_AUDIENCE_ID || 'default'
+        });
+        console.log('Added to Resend audience:', email);
+      } catch (audienceError: any) {
+        // Don't fail the whole operation if audience add fails
+        console.warn('Could not add to audience (may already exist):', audienceError.message);
+      }
+
       // Send notification to owner
       const ownerEmailResult = await resend.emails.send({
-        from: 'North Shore Pickleball Club <noreply@northshorepickleballclub.org>',
-        to: 'nspcnewsletter@northshorepickleballclub.org',
+        from: 'NSPC Newsletter <newsletter@northshorepickleballclub.org>',
+        to: 'info@northshorepickleballclub.org',
         subject: `New Newsletter Subscriber: ${email}`,
         html: getOwnerNotificationHTML(email, subscriptionTime, welcomeEmailHTML),
       });
