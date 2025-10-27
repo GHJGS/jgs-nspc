@@ -10,10 +10,9 @@ export default function HeroSection() {
         <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
           <div className="flex-1 text-center lg:text-left animate-fade-in">
             <a 
-              href="#" 
-              onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+              href="https://northshorepickleball.club"
               className="inline-block cursor-pointer"
-              aria-label="Scroll to top"
+              aria-label="Visit North Shore Pickleball Club website"
             >
               <img 
                 src={nspcLogo} 

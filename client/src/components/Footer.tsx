@@ -47,10 +47,9 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-4 mb-4">
               <a 
-                href="#" 
-                onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+                href="https://northshorepickleball.club"
                 className="transition-opacity hover:opacity-100 cursor-pointer"
-                aria-label="Scroll to top"
+                aria-label="Visit North Shore Pickleball Club website"
               >
                 <img 
                   src={nspcLogo} 
