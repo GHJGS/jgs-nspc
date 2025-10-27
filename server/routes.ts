@@ -68,7 +68,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       // Send welcome email to subscriber
       console.log('📤 Sending welcome email to subscriber:', email);
       const subscriberEmailResult = await resend.emails.send({
-        from: 'North Shore Pickleball Club <noreply@northshorepickleballclub.org>',
+        from: 'North Shore Pickleball Club <noreply@mail.northshorepickleballclub.org>',
         to: email,
         subject: 'Welcome to North Shore Pickleball Club Newsletter',
         html: welcomeEmailHTML,
@@ -83,8 +83,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
       // Send notification to owner
       console.log('📤 Sending owner notification...');
       const ownerEmailResult = await resend.emails.send({
-        from: 'NSPC Newsletter <newsletter@northshorepickleballclub.org>',
-        to: 'info@northshorepickleballclub.org',
+        from: 'NSPC Newsletter <newsletter@mail.northshorepickleballclub.org>',
+        to: 'info@mail.northshorepickleballclub.org',
         subject: `New Newsletter Subscriber: ${email}`,
         html: getOwnerNotificationHTML(email, subscriptionTime, welcomeEmailHTML),
       });
