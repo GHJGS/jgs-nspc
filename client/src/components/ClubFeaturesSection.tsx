@@ -37,7 +37,7 @@ export default function ClubFeaturesSection() {
       icon: Heart,
       title: "Welcoming Community",
       description: "Join Sydney's friendliest pickleball club",
-      highlight: "Ages 18 to 80+"
+      highlight: "All Ages"
     }
   ];
 

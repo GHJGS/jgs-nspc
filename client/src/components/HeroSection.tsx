@@ -30,7 +30,7 @@ export default function HeroSection() {
           
           <div className="flex-1 grid grid-cols-2 gap-4 max-w-md animate-fade-in" style={{ animationDelay: '0.8s' }}>
             <div className="bg-card p-4 rounded-xl text-center hover-elevate">
-              <div className="text-3xl font-heading font-bold text-primary">4</div>
+              <div className="text-3xl font-heading font-bold text-primary">12</div>
               <div className="text-sm text-muted-foreground">Courts Available</div>
             </div>
             <div className="bg-card p-4 rounded-xl text-center hover-elevate">

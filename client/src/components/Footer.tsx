@@ -72,8 +72,8 @@ export default function Footer() {
 
               <div className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <a href="mailto:info@worldpickleballassociation.com" className="hover:text-accent transition-colors">
-                  <p className="text-sm break-all">info@worldpickleballassociation.com</p>
+                <a href="mailto:info@northshorepickleballclub.org" className="hover:text-accent transition-colors">
+                  <p className="text-sm break-all">info@northshorepickleballclub.org</p>
                 </a>
               </div>
             </div>
@@ -86,17 +86,32 @@ export default function Footer() {
               Get the latest news, tournament updates, and special offers delivered to your inbox.
             </p>
             
-            <div className="bg-accent/20 px-4 py-8 rounded-lg mb-6 text-center">
-              <p className="text-lg font-semibold text-accent mb-2">Newsletter Signup</p>
-              <p className="text-sm opacity-80">Coming Soon</p>
-            </div>
+            <form onSubmit={handleSubmit} className="space-y-3">
+              <Input
+                type="email"
+                placeholder="Enter your email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                required
+                className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
+                data-testid="input-newsletter-email"
+              />
+              <Button 
+                type="submit" 
+                className="w-full bg-accent hover:bg-accent/90 text-accent-foreground hover-elevate active-elevate-2"
+                disabled={subscribed}
+                data-testid="button-newsletter-subscribe"
+              >
+                {subscribed ? "Subscribed!" : "Subscribe to Newsletter"}
+              </Button>
+            </form>
 
-            <div className="space-y-2">
+            <div className="mt-6">
               <a 
                 href="https://www.youtube.com/@AussieJohnG"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 text-sm hover:text-accent transition-colors"
+                className="flex items-center gap-2 text-sm hover:text-accent transition-colors justify-center"
               >
                 <Youtube className="w-5 h-5" />
                 <span>Watch training videos</span>
