@@ -9,12 +9,19 @@ export default function HeroSection() {
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
           <div className="flex-1 text-center lg:text-left animate-fade-in">
-            <img 
-              src={nspcLogo} 
-              alt="North Shore Pickleball Club Logo" 
-              className="w-48 md:w-56 lg:w-64 mx-auto lg:mx-0 mb-6 animate-slide-up"
-              data-testid="img-nspc-logo"
-            />
+            <a 
+              href="#" 
+              onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+              className="inline-block cursor-pointer"
+              aria-label="Scroll to top"
+            >
+              <img 
+                src={nspcLogo} 
+                alt="North Shore Pickleball Club Logo" 
+                className="w-48 md:w-56 lg:w-64 mx-auto lg:mx-0 mb-6 animate-slide-up hover:scale-105 transition-transform"
+                data-testid="img-nspc-logo"
+              />
+            </a>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-foreground mb-4 animate-slide-up" 
                 style={{ animationDelay: '0.2s' }}
                 data-testid="text-club-name">

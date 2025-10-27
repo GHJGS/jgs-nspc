@@ -46,16 +46,31 @@ export default function Footer() {
           {/* Brand & Affiliation Column */}
           <div>
             <div className="flex items-center gap-4 mb-4">
-              <img 
-                src={nspcLogo} 
-                alt="NSPC Logo" 
-                className="h-24 w-auto opacity-90"
-              />
-              <img 
-                src={wpaLogo} 
-                alt="WPA Logo" 
-                className="h-24 w-auto opacity-90"
-              />
+              <a 
+                href="#" 
+                onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+                className="transition-opacity hover:opacity-100 cursor-pointer"
+                aria-label="Scroll to top"
+              >
+                <img 
+                  src={nspcLogo} 
+                  alt="NSPC Logo" 
+                  className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
+                />
+              </a>
+              <a 
+                href="https://worldpickleballtournaments.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-opacity hover:opacity-100"
+                aria-label="Visit World Pickleball Tournaments"
+              >
+                <img 
+                  src={wpaLogo} 
+                  alt="WPA Logo" 
+                  className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
+                />
+              </a>
             </div>
             <h3 className="text-2xl font-heading font-bold mb-3">
               North Shore Pickleball Club
@@ -123,8 +138,8 @@ export default function Footer() {
             
             <div className="relative">
               {/* Coming Soon - Newsletter */}
-              <div className="bg-accent/10 border border-accent/30 rounded-lg p-6 text-center">
-                <p className="text-accent-foreground/90 text-base font-medium">
+              <div className="bg-accent/20 border-2 border-accent rounded-lg p-6 text-center">
+                <p className="text-accent font-semibold text-base">
                   Newsletter sign-up coming soon
                 </p>
               </div>
