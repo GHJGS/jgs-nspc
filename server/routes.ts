@@ -62,10 +62,17 @@ export async function registerRoutes(app: Express): Promise<Server> {
         success: true, 
         message: "Successfully subscribed to newsletter!" 
       });
-    } catch (error) {
+    } catch (error: any) {
       console.error('Newsletter signup error:', error);
+      console.error('Error details:', {
+        message: error.message,
+        name: error.name,
+        statusCode: error.statusCode,
+        response: error.response
+      });
       res.status(500).json({ 
-        error: "Failed to subscribe. Please try again later." 
+        error: "Failed to subscribe. Please try again later.",
+        details: process.env.NODE_ENV === 'development' ? error.message : undefined
       });
     }
   });
