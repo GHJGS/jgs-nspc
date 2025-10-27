@@ -122,14 +122,10 @@ export default function Footer() {
             </p>
             
             <div className="relative">
-              {/* Coming Soon Overlay */}
-              <div className="bg-gradient-to-br from-accent/90 to-accent rounded-lg p-8 text-center border-2 border-accent-foreground/20">
-                <h3 className="text-2xl font-bold mb-2 text-accent-foreground">Newsletter Coming Soon!</h3>
-                <p className="text-accent-foreground/90 text-base mb-2">
-                  We're setting up something special for you
-                </p>
-                <p className="text-sm text-accent-foreground/70 mt-3">
-                  In the meantime, call or text John at <strong>0490 109 334</strong> to stay updated
+              {/* Coming Soon - Newsletter */}
+              <div className="bg-accent/10 border border-accent/30 rounded-lg p-6 text-center">
+                <p className="text-accent-foreground/90 text-base font-medium">
+                  Newsletter sign-up coming soon
                 </p>
               </div>
             </div>
