@@ -122,32 +122,16 @@ export default function Footer() {
             </p>
             
             <div className="relative">
-              {subscribed ? (
-                <div className="bg-accent text-accent-foreground rounded-lg p-8 text-center">
-                  <h3 className="text-2xl font-bold mb-2">You're In!</h3>
-                  <p className="text-lg mb-1">Welcome to North Shore Pickleball Club</p>
-                  <p className="text-sm mt-3 opacity-90">Check your email for confirmation</p>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-3">
-                  <Input
-                    type="email"
-                    placeholder="Enter your email"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    required
-                    className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
-                    data-testid="input-newsletter-email"
-                  />
-                  <Button 
-                    type="submit" 
-                    className="w-full bg-accent hover:bg-accent/90 text-accent-foreground hover-elevate active-elevate-2"
-                    data-testid="button-newsletter-subscribe"
-                  >
-                    Subscribe to Newsletter
-                  </Button>
-                </form>
-              )}
+              {/* Coming Soon Overlay */}
+              <div className="bg-gradient-to-br from-accent/90 to-accent rounded-lg p-8 text-center border-2 border-accent-foreground/20">
+                <h3 className="text-2xl font-bold mb-2 text-accent-foreground">Newsletter Coming Soon!</h3>
+                <p className="text-accent-foreground/90 text-base mb-2">
+                  We're setting up something special for you
+                </p>
+                <p className="text-sm text-accent-foreground/70 mt-3">
+                  In the meantime, call or text John at <strong>0490 109 334</strong> to stay updated
+                </p>
+              </div>
             </div>
 
             <div className="mt-6">
