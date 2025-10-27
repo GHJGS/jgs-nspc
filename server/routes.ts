@@ -5,7 +5,7 @@ import { Resend } from "resend";
 import { getSubscriberEmailHTML, getOwnerNotificationHTML } from "./resend-service";
 
 export async function registerRoutes(app: Express): Promise<Server> {
-  // Newsletter signup endpoint
+  // Newsletter signup endpoint - handles email subscriptions
   app.post("/api/newsletter-signup", async (req, res) => {
     try {
       const { email } = req.body;
