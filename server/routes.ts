@@ -14,8 +14,17 @@ export async function registerRoutes(app: Express): Promise<Server> {
         return res.status(400).json({ error: "Please provide a valid email address" });
       }
 
+      // Validate RESEND_API_KEY exists
+      const apiKey = process.env.RESEND_API_KEY;
+      if (!apiKey) {
+        console.error('❌ RESEND_API_KEY not configured');
+        return res.status(500).json({ 
+          error: "Newsletter service not configured. Please contact the administrator." 
+        });
+      }
+
       // Create Resend client directly
-      const resend = new Resend(process.env.RESEND_API_KEY);
+      const resend = new Resend(apiKey);
       
       // Format subscription time
       const subscriptionTime = new Date().toLocaleString('en-AU', {
