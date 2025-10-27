@@ -14,10 +14,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         return res.status(400).json({ error: "Please provide a valid email address" });
       }
 
-      // Validate RESEND_API_KEY exists
-      const apiKey = process.env.RESEND_API_KEY;
+      // Validate API key exists (checking both variable names for compatibility)
+      const apiKey = process.env.RESEND_API_KEY || process.env.NSPC_Newsletter;
       if (!apiKey) {
-        console.error('❌ RESEND_API_KEY not configured');
+        console.error('❌ Newsletter API key not configured');
         return res.status(500).json({ 
           error: "Newsletter service not configured. Please contact the administrator." 
         });
