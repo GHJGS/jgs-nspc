@@ -12,7 +12,7 @@ export default function ClubFeaturesSection() {
     {
       icon: Users,
       title: "Social Play",
-      description: "No partner required! Maximum 4 per court ensures no waiting time",
+      description: "No partner required! Maximum 4 per court on our 12 courts ensures no waiting time",
       highlight: "Make new friends"
     },
     {
@@ -35,9 +35,9 @@ export default function ClubFeaturesSection() {
     },
     {
       icon: Heart,
-      title: "Welcoming Community",
-      description: "Join Sydney's friendliest pickleball club",
-      highlight: "All Ages"
+      title: "Experienced Players",
+      description: "Wear appropriate sportswear with pickleball or tennis shoes for hard courts",
+      highlight: "All Ages Welcome"
     }
   ];
 

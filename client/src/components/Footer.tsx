@@ -1,21 +1,42 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { MapPin, Phone, Mail, Clock, Youtube, Heart } from "lucide-react";
-import wpaLogo from "@assets/WPA LOGO - World Pickleball Association_1761357169830.png";
-import { useState } from "react";
+import wpaLogo from "@assets/WPA LOGO - World Pickleball Association.png";
+import nspcLogo from "@assets/NSPC LOGO - Footer.png";
+import { useState, useEffect } from "react";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    console.log('Newsletter signup:', email);
-    setSubscribed(true);
-    setTimeout(() => {
-      setSubscribed(false);
-      setEmail("");
-    }, 3000);
+    
+    try {
+      const response = await fetch('/api/newsletter-signup', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ email }),
+      });
+      
+      const data = await response.json();
+      
+      if (response.ok) {
+        setSubscribed(true);
+        setTimeout(() => {
+          setSubscribed(false);
+          setEmail("");
+        }, 5000);
+      } else {
+        console.error('Subscription failed:', data.error);
+        alert(data.error || 'Failed to subscribe. Please try again.');
+      }
+    } catch (error) {
+      console.error('Newsletter signup error:', error);
+      alert('Failed to subscribe. Please try again later.');
+    }
   };
 
   return (
@@ -24,11 +45,18 @@ export default function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12 mb-12">
           {/* Brand & Affiliation Column */}
           <div>
-            <img 
-              src={wpaLogo} 
-              alt="WPA Logo" 
-              className="w-32 mb-4 opacity-90"
-            />
+            <div className="flex items-center gap-4 mb-4">
+              <img 
+                src={nspcLogo} 
+                alt="NSPC Logo" 
+                className="h-24 w-auto opacity-90"
+              />
+              <img 
+                src={wpaLogo} 
+                alt="WPA Logo" 
+                className="h-24 w-auto opacity-90"
+              />
+            </div>
             <h3 className="text-2xl font-heading font-bold mb-3">
               North Shore Pickleball Club
             </h3>
@@ -57,8 +85,15 @@ export default function Footer() {
                 <Clock className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-medium">Open Daily</p>
-                  <p className="text-sm opacity-80">Morning: 8am-12pm</p>
-                  <p className="text-sm opacity-80">Evening: 5pm-9pm</p>
+                  <p className="text-sm opacity-80">
+                    <span className="inline-block w-20">Morning:</span>8am-12pm
+                  </p>
+                  <p className="text-sm opacity-80">
+                    <span className="inline-block w-20">Afternoon:</span>5pm-7pm
+                  </p>
+                  <p className="text-sm opacity-80">
+                    <span className="inline-block w-20">Evening:</span>7pm-9pm
+                  </p>
                 </div>
               </div>
 
@@ -86,25 +121,34 @@ export default function Footer() {
               Get the latest news, tournament updates, and special offers delivered to your inbox.
             </p>
             
-            <form onSubmit={handleSubmit} className="space-y-3">
-              <Input
-                type="email"
-                placeholder="Enter your email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                required
-                className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
-                data-testid="input-newsletter-email"
-              />
-              <Button 
-                type="submit" 
-                className="w-full bg-accent hover:bg-accent/90 text-accent-foreground hover-elevate active-elevate-2"
-                disabled={subscribed}
-                data-testid="button-newsletter-subscribe"
-              >
-                {subscribed ? "Subscribed!" : "Subscribe to Newsletter"}
-              </Button>
-            </form>
+            <div className="relative">
+              {subscribed ? (
+                <div className="bg-accent text-accent-foreground rounded-lg p-8 text-center">
+                  <h3 className="text-2xl font-bold mb-2">You're In!</h3>
+                  <p className="text-lg mb-1">Welcome to North Shore Pickleball Club</p>
+                  <p className="text-sm mt-3 opacity-90">Check your email for confirmation</p>
+                </div>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-3">
+                  <Input
+                    type="email"
+                    placeholder="Enter your email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    required
+                    className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
+                    data-testid="input-newsletter-email"
+                  />
+                  <Button 
+                    type="submit" 
+                    className="w-full bg-accent hover:bg-accent/90 text-accent-foreground hover-elevate active-elevate-2"
+                    data-testid="button-newsletter-subscribe"
+                  >
+                    Subscribe to Newsletter
+                  </Button>
+                </form>
+              )}
+            </div>
 
             <div className="mt-6">
               <a 

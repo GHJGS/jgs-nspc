@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ExternalLink } from "lucide-react";
-import articleImage from "@assets/North Shore Living ARTICLE - Pickleball Fever Hits Primrose Park_1761357169830.png";
+import articleImage from "@assets/North Shore Living ARTICLE - Pickleball Fever Hits Primrose Park.png";
 
 export default function FeaturedArticleSection() {
   const handleArticleClick = () => {

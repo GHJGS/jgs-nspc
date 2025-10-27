@@ -1,4 +1,4 @@
-import wpaLogo from "@assets/WPA LOGO - World Pickleball Association_1761357169830.png";
+import nspcLogo from "@assets/NSPC LOGO - Transparent.png";
 import { ChevronRight } from "lucide-react";
 
 export default function HeroSection() {
@@ -10,10 +10,10 @@ export default function HeroSection() {
         <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
           <div className="flex-1 text-center lg:text-left animate-fade-in">
             <img 
-              src={wpaLogo} 
-              alt="World Pickleball Association Logo" 
-              className="w-40 md:w-48 lg:w-56 mx-auto lg:mx-0 mb-6 animate-slide-up"
-              data-testid="img-wpa-logo"
+              src={nspcLogo} 
+              alt="North Shore Pickleball Club Logo" 
+              className="w-48 md:w-56 lg:w-64 mx-auto lg:mx-0 mb-6 animate-slide-up"
+              data-testid="img-nspc-logo"
             />
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-foreground mb-4 animate-slide-up" 
                 style={{ animationDelay: '0.2s' }}
@@ -35,7 +35,7 @@ export default function HeroSection() {
             </div>
             <div className="bg-card p-4 rounded-xl text-center hover-elevate">
               <div className="text-3xl font-heading font-bold text-primary">$20</div>
-              <div className="text-sm text-muted-foreground">Per Session</div>
+              <div className="text-sm text-muted-foreground">Per 2-Hour Session</div>
             </div>
             <div className="bg-card p-4 rounded-xl text-center hover-elevate">
               <div className="text-3xl font-heading font-bold text-primary">7</div>
@@ -44,6 +44,7 @@ export default function HeroSection() {
             <div className="bg-card p-4 rounded-xl text-center hover-elevate">
               <div className="text-3xl font-heading font-bold text-primary">All</div>
               <div className="text-sm text-muted-foreground">Equipment Provided</div>
+              <div className="text-xs text-muted-foreground/80 mt-1">(for beginners)</div>
             </div>
           </div>
         </div>

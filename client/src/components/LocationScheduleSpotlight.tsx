@@ -36,7 +36,9 @@ export default function LocationScheduleSpotlight() {
               <div className="p-3 bg-accent rounded-full mb-4">
                 <Calendar className="w-8 h-8 text-accent-foreground" />
               </div>
-              <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">Play Times Daily</h2>
+              <h2 className="text-2xl md:text-3xl font-heading font-bold mb-2">Play Times Daily</h2>
+              <p className="text-lg font-medium opacity-90 mb-1">2-Hour Sessions Throughout the Day</p>
+              <p className="text-lg font-medium opacity-90 mb-4">7 Days Per Week</p>
               <div className="grid grid-cols-3 gap-4 mb-6">
                 <div className="text-center">
                   <Clock className="w-6 h-6 mx-auto mb-2 text-accent" />
