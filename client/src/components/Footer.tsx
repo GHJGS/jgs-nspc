@@ -44,8 +44,8 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-4">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12 mb-12">
           {/* Brand & Affiliation Column */}
-          <div>
-            <div className="flex items-center gap-4 mb-4">
+          <div className="md:text-left text-center">
+            <div className="flex items-center gap-4 mb-4 md:justify-start justify-center">
               <a 
                 href="https://northshorepickleball.club"
                 className="transition-opacity hover:opacity-100 cursor-pointer"
@@ -83,7 +83,7 @@ export default function Footer() {
           </div>
 
           {/* Quick Info Column */}
-          <div>
+          <div className="md:text-left text-center">
             <h4 className="text-xl font-heading font-bold mb-4">Visit & Play</h4>
             <div className="space-y-3">
               <div className="flex items-start gap-3">
@@ -129,7 +129,7 @@ export default function Footer() {
           </div>
 
           {/* Newsletter Column */}
-          <div>
+          <div className="md:text-left text-center">
             <h4 className="text-xl font-heading font-bold mb-4">Stay Updated</h4>
             <p className="text-sm opacity-80 mb-4">
               Get the latest news, tournament updates, and special offers delivered to your inbox.
@@ -175,21 +175,23 @@ export default function Footer() {
                 <span>Watch training videos</span>
               </a>
             </div>
-
-            {/* Full Website Coming Soon Message */}
-            <div className="mt-8 pt-6 border-t border-white/10">
-              <p className="text-sm text-center opacity-70 italic">
-                Full website launching soon — Stay tuned!
-              </p>
-            </div>
           </div>
+        </div>
+
+        {/* Full Website Coming Soon Message */}
+        <div className="mt-8 mb-4">
+          <p className="text-sm text-center opacity-70 italic animate-[pulse_3s_ease-in-out_infinite]">
+            Full website launching soon — Stay tuned!
+          </p>
+          {/* Temporary blank line */}
+          <div className="h-4"></div>
         </div>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/10">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm opacity-70">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm opacity-70 text-center md:text-left">
             <p>© 2025 North Shore Pickleball Club. All rights reserved.</p>
-            <p className="flex items-center gap-1">
+            <p className="flex items-center gap-1 justify-center md:justify-start">
               Made with <Heart className="w-4 h-4 text-accent" /> for the pickleball community
             </p>
           </div>
