@@ -61,6 +61,15 @@
     <!-- Load fonts asynchronously to prevent render blocking -->
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+    <script>
+      // Fallback for async font loading
+      (function() {
+        var link = document.querySelector('link[rel="preload"][as="style"]');
+        if (link && !link.onload) {
+          link.rel = 'stylesheet';
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
