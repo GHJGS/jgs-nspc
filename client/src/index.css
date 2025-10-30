@@ -2,6 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Font loading optimization - prevent invisible text */
+@font-face {
+  font-family: 'Nunito';
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  font-display: swap;
+}
+
 @layer utilities {
   @keyframes confetti-fall {
     0% {

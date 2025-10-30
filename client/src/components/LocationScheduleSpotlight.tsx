@@ -9,7 +9,7 @@ export default function LocationScheduleSpotlight() {
           {/* Location Block */}
           <div className="animate-slide-up text-center">
             <div className="flex flex-col items-center mb-6">
-              <div className="p-3 bg-accent rounded-full mb-4">
+              <div className="p-3 bg-accent rounded-full mb-4" aria-hidden="true">
                 <MapPin className="w-8 h-8 text-accent-foreground" />
               </div>
               <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">Find Us Here</h2>
@@ -20,9 +20,10 @@ export default function LocationScheduleSpotlight() {
               </div>
               <div className="mt-6 space-y-3">
                 <a href="tel:0490109334" 
-                   className="inline-flex items-center gap-2 text-accent font-semibold hover:underline"
+                   className="inline-flex items-center gap-2 text-accent font-semibold hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded"
+                   aria-label="Call John Gill at 0490 109 334"
                    data-testid="link-phone-spotlight">
-                  <Phone className="w-5 h-5" />
+                  <Phone className="w-5 h-5" aria-hidden="true" />
                   <span className="text-lg">0490 109 334</span>
                 </a>
                 <p className="text-sm opacity-80">Call or text John Gill to book</p>
@@ -33,7 +34,7 @@ export default function LocationScheduleSpotlight() {
           {/* Schedule Block */}
           <div className="animate-slide-up text-center" style={{ animationDelay: '0.2s' }}>
             <div className="flex flex-col items-center mb-6">
-              <div className="p-3 bg-accent rounded-full mb-4">
+              <div className="p-3 bg-accent rounded-full mb-4" aria-hidden="true">
                 <Calendar className="w-8 h-8 text-accent-foreground" />
               </div>
               <h2 className="text-2xl md:text-3xl font-heading font-bold mb-2">Play Times Daily</h2>
@@ -41,17 +42,17 @@ export default function LocationScheduleSpotlight() {
               <p className="text-lg font-medium opacity-90 mb-4">7 Days Per Week</p>
               <div className="grid grid-cols-3 gap-4 mb-6">
                 <div className="text-center">
-                  <Clock className="w-6 h-6 mx-auto mb-2 text-accent" />
+                  <Clock className="w-6 h-6 mx-auto mb-2 text-accent" aria-hidden="true" />
                   <p className="font-bold text-lg">Morning</p>
                   <p className="text-sm opacity-90">8am-12pm</p>
                 </div>
                 <div className="text-center">
-                  <Clock className="w-6 h-6 mx-auto mb-2 text-accent" />
+                  <Clock className="w-6 h-6 mx-auto mb-2 text-accent" aria-hidden="true" />
                   <p className="font-bold text-lg">Afternoon</p>
                   <p className="text-sm opacity-90">5-7pm</p>
                 </div>
                 <div className="text-center">
-                  <Clock className="w-6 h-6 mx-auto mb-2 text-accent" />
+                  <Clock className="w-6 h-6 mx-auto mb-2 text-accent" aria-hidden="true" />
                   <p className="font-bold text-lg">Evening</p>
                   <p className="text-sm opacity-90">7-9pm</p>
                 </div>

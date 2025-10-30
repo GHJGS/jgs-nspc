@@ -8,7 +8,7 @@ export default function CoachingCertification() {
       <div className="max-w-6xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           <div className="animate-slide-up md:text-left text-center">
-            <GraduationCap className="w-12 h-12 text-primary mb-4 md:mx-0 mx-auto" />
+            <GraduationCap className="w-12 h-12 text-primary mb-4 md:mx-0 mx-auto" aria-hidden="true" />
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
               Learn from the <span className="text-primary">Best</span>
             </h2>
@@ -19,7 +19,7 @@ export default function CoachingCertification() {
             <div className="space-y-4">
               <Card className="p-4 border-l-4 border-l-primary">
                 <div className="flex items-center gap-3 md:justify-start justify-center">
-                  <Award className="w-6 h-6 text-accent flex-shrink-0" />
+                  <Award className="w-6 h-6 text-accent flex-shrink-0" aria-hidden="true" />
                   <div className="md:text-left text-center">
                     <p className="font-semibold">Private & Group Coaching</p>
                     <p className="text-sm text-muted-foreground">Tailored sessions for all skill levels</p>
@@ -29,7 +29,7 @@ export default function CoachingCertification() {
               
               <Card className="p-4 border-l-4 border-l-primary">
                 <div className="flex items-center gap-3 md:justify-start justify-center">
-                  <Award className="w-6 h-6 text-accent flex-shrink-0" />
+                  <Award className="w-6 h-6 text-accent flex-shrink-0" aria-hidden="true" />
                   <div className="md:text-left text-center">
                     <p className="font-semibold">WPA Instructor Certification</p>
                     <p className="text-sm text-muted-foreground">Become a certified pickleball instructor</p>
@@ -52,9 +52,9 @@ export default function CoachingCertification() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2"
                 >
-                  <Youtube className="w-5 h-5" />
+                  <Youtube className="w-5 h-5" aria-hidden="true" />
                   Watch Training Videos
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </a>
               </Button>
               
@@ -79,7 +79,7 @@ export default function CoachingCertification() {
             >
               <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl p-8 hover-elevate transition-all duration-300 group-hover:from-primary/15 group-hover:to-accent/15">
                 <div className="text-center">
-                  <Youtube className="w-20 h-20 text-destructive mx-auto mb-4 group-hover:scale-110 transition-transform duration-300" />
+                  <Youtube className="w-20 h-20 text-destructive mx-auto mb-4 group-hover:scale-110 transition-transform duration-300" aria-hidden="true" />
                   <p className="text-2xl font-heading font-bold mb-2">Learn Online</p>
                   <p className="text-muted-foreground mb-4">
                     Free training videos and tips

@@ -58,7 +58,7 @@ export default function FeaturedArticleSection() {
             data-testid="button-read-article"
             className="hover-elevate active-elevate-2"
           >
-            <ExternalLink className="w-5 h-5 mr-2" />
+                  <ExternalLink className="w-5 h-5 mr-2" aria-hidden="true" />
             Read Full Article
           </Button>
         </div>

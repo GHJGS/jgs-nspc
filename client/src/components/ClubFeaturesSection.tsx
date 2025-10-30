@@ -59,7 +59,7 @@ export default function ClubFeaturesSection() {
               style={{ animationDelay: `${index * 0.1}s` }}
               data-testid={`card-feature-${index}`}
             >
-              <feature.icon className="w-10 h-10 text-primary mb-4" />
+              <feature.icon className="w-10 h-10 text-primary mb-4" aria-hidden="true" />
               <h3 className="text-xl font-heading font-bold mb-2">{feature.title}</h3>
               <p className="text-muted-foreground mb-12">{feature.description}</p>
               <p className="text-sm font-semibold bg-accent/20 text-accent-foreground px-3 py-1 rounded-full inline-block absolute bottom-6">

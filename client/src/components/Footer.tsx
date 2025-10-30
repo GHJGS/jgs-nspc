@@ -96,7 +96,7 @@ export default function Footer() {
             <div className="space-y-3">
               <div className="flex items-start gap-3 md:justify-start justify-center">
                 <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <div className="md:text-left text-center">
+                <div className="md:text-left text-center w-full">
                   <p className="font-medium">Warrimoo Oval Courts</p>
                   <p className="text-sm opacity-80">161 Warrimoo Avenue</p>
                   <p className="text-sm opacity-80">St Ives Chase NSW 2075</p>
@@ -105,23 +105,23 @@ export default function Footer() {
               
               <div className="flex items-start gap-3 md:justify-start justify-center">
                 <Clock className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <div className="md:text-left text-center">
+                <div className="md:text-left text-center w-full">
                   <p className="font-medium">Open Daily</p>
-                  <p className="text-sm opacity-80">
-                    <span className="md:inline-block hidden w-20">Morning:</span><span className="md:hidden">Morning: </span>8am-12pm
+                  <p className="text-sm opacity-80 text-center md:text-left">
+                    <span className="md:inline-block md:w-20">Morning:</span> 8am-12pm
                   </p>
-                  <p className="text-sm opacity-80">
-                    <span className="md:inline-block hidden w-20">Afternoon:</span><span className="md:hidden">Afternoon: </span>5pm-7pm
+                  <p className="text-sm opacity-80 text-center md:text-left">
+                    <span className="md:inline-block md:w-20">Afternoon:</span> 5pm-7pm
                   </p>
-                  <p className="text-sm opacity-80">
-                    <span className="md:inline-block hidden w-20">Evening:</span><span className="md:hidden">Evening: </span>7pm-9pm
+                  <p className="text-sm opacity-80 text-center md:text-left">
+                    <span className="md:inline-block md:w-20">Evening:</span> 7pm-9pm
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start gap-3 md:justify-start justify-center">
                 <Phone className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <a href="tel:0490109334" className="hover:text-accent transition-colors md:text-left text-center">
+                <a href="tel:0490109334" className="hover:text-accent transition-colors md:text-left text-center w-full">
                   <p className="font-medium">0490 109 334</p>
                   <p className="text-sm opacity-80">Call or text John Gill</p>
                 </a>
@@ -129,7 +129,7 @@ export default function Footer() {
 
               <div className="flex items-start gap-3 md:justify-start justify-center">
                 <Mail className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <a href="mailto:info@northshorepickleballclub.org" className="hover:text-accent transition-colors md:text-left text-center">
+                <a href="mailto:info@northshorepickleballclub.org" className="hover:text-accent transition-colors md:text-left text-center w-full">
                   <p className="text-sm break-all">info@northshorepickleballclub.org</p>
                 </a>
               </div>
@@ -199,7 +199,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-sm hover:text-accent transition-colors justify-center"
               >
-                <Youtube className="w-5 h-5" />
+                <Youtube className="w-5 h-5" aria-hidden="true" />
                 <span>Watch training videos</span>
               </a>
             </div>
