@@ -19,13 +19,28 @@ export default function FeaturedArticleSection() {
           </p>
         </div>
 
-        <div className="relative group cursor-pointer animate-fade-in rounded-2xl shadow-xl overflow-hidden" onClick={handleArticleClick}>
+        <div 
+          className="relative group cursor-pointer animate-fade-in rounded-2xl shadow-xl overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" 
+          onClick={handleArticleClick}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              handleArticleClick();
+            }
+          }}
+          role="button"
+          tabIndex={0}
+          aria-label="Read North Shore Living article: Pickleball Fever Hits Primrose Park"
+        >
           <div className="relative overflow-hidden">
             <img 
               src={articleImage} 
-              alt="North Shore Living Article - Pickleball Fever Hits Primrose Park" 
+              alt="North Shore Living Article - Pickleball Fever Hits Primrose Park featuring pickleball players at Primrose Park" 
               className="w-full h-auto transition-all duration-500 group-hover:brightness-110"
               data-testid="img-article"
+              width="1200"
+              height="630"
+              loading="lazy"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
             <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">

@@ -12,9 +12,13 @@ export default function Home() {
   return (
     <>
       <SchemaMarkup />
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md">
+        Skip to main content
+      </a>
       <div className="min-h-screen bg-background">
       <ComingSoonBanner />
       <HeroSection />
+      <main id="main-content">
       <div className="pb-1 px-4 bg-background">
         <div className="max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
@@ -35,6 +39,7 @@ export default function Home() {
       <ClubFeaturesSection />
       <CoachingCertification />
       <FeaturedArticleSection />
+      </main>
       <Footer />
       </div>
     </>

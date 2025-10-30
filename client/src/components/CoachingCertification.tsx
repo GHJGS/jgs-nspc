@@ -7,8 +7,8 @@ export default function CoachingCertification() {
     <section className="py-16 md:py-20 px-4" data-testid="section-coaching">
       <div className="max-w-6xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-          <div className="animate-slide-up">
-            <GraduationCap className="w-12 h-12 text-primary mb-4" />
+          <div className="animate-slide-up md:text-left text-center">
+            <GraduationCap className="w-12 h-12 text-primary mb-4 md:mx-0 mx-auto" />
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
               Learn from the <span className="text-primary">Best</span>
             </h2>
@@ -18,9 +18,9 @@ export default function CoachingCertification() {
             
             <div className="space-y-4">
               <Card className="p-4 border-l-4 border-l-primary">
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-3 md:justify-start justify-center">
                   <Award className="w-6 h-6 text-accent flex-shrink-0" />
-                  <div>
+                  <div className="md:text-left text-center">
                     <p className="font-semibold">Private & Group Coaching</p>
                     <p className="text-sm text-muted-foreground">Tailored sessions for all skill levels</p>
                   </div>
@@ -28,9 +28,9 @@ export default function CoachingCertification() {
               </Card>
               
               <Card className="p-4 border-l-4 border-l-primary">
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-3 md:justify-start justify-center">
                   <Award className="w-6 h-6 text-accent flex-shrink-0" />
-                  <div>
+                  <div className="md:text-left text-center">
                     <p className="font-semibold">WPA Instructor Certification</p>
                     <p className="text-sm text-muted-foreground">Become a certified pickleball instructor</p>
                   </div>
@@ -38,7 +38,7 @@ export default function CoachingCertification() {
               </Card>
             </div>
 
-            <div className="mt-8 flex flex-col sm:flex-row gap-4">
+            <div className="mt-8 flex flex-col sm:flex-row gap-4 md:justify-start justify-center">
               <Button 
                 variant="default" 
                 size="lg"

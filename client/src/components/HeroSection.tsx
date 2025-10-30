@@ -3,7 +3,7 @@ import { ChevronRight } from "lucide-react";
 
 export default function HeroSection() {
   return (
-    <section className="pt-24 pb-0 px-4 bg-gradient-to-br from-background via-muted/20 to-background relative overflow-hidden" data-testid="section-hero">
+    <section className="pt-24 pb-0 px-4 bg-gradient-to-br from-background via-muted/20 to-background relative overflow-hidden" data-testid="section-hero" aria-label="Hero section with club information">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent pointer-events-none" />
       
       <div className="max-w-6xl mx-auto">
@@ -19,6 +19,10 @@ export default function HeroSection() {
                 alt="North Shore Pickleball Club Logo" 
                 className="w-48 md:w-56 lg:w-64 mx-auto lg:mx-0 mb-6 animate-slide-up hover:scale-105 transition-transform"
                 data-testid="img-nspc-logo"
+                width="256"
+                height="256"
+                fetchPriority="high"
+                loading="eager"
               />
             </a>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-foreground mb-4 animate-slide-up" 

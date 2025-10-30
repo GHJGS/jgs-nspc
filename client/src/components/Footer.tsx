@@ -42,7 +42,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-secondary text-secondary-foreground pt-16 pb-8">
+    <footer className="bg-secondary text-secondary-foreground pt-16 pb-8" role="contentinfo" aria-label="Site footer">
       <div className="max-w-6xl mx-auto px-4">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12 mb-12">
           {/* Brand & Affiliation Column */}
@@ -55,8 +55,11 @@ export default function Footer() {
               >
                 <img 
                   src={nspcLogo} 
-                  alt="NSPC Logo" 
+                  alt="North Shore Pickleball Club Logo" 
                   className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
+                  width="96"
+                  height="96"
+                  loading="lazy"
                 />
               </a>
               <a 
@@ -68,8 +71,11 @@ export default function Footer() {
               >
                 <img 
                   src={wpaLogo} 
-                  alt="WPA Logo" 
+                  alt="World Pickleball Association Logo" 
                   className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
+                  width="96"
+                  height="96"
+                  loading="lazy"
                 />
               </a>
             </div>
@@ -88,42 +94,42 @@ export default function Footer() {
           <div className="md:text-left text-center">
             <h4 className="text-xl font-heading font-bold mb-4">Visit & Play</h4>
             <div className="space-y-3">
-              <div className="flex items-start gap-3">
+              <div className="flex items-start gap-3 md:justify-start justify-center">
                 <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <div>
+                <div className="md:text-left text-center">
                   <p className="font-medium">Warrimoo Oval Courts</p>
                   <p className="text-sm opacity-80">161 Warrimoo Avenue</p>
                   <p className="text-sm opacity-80">St Ives Chase NSW 2075</p>
                 </div>
               </div>
               
-              <div className="flex items-start gap-3">
+              <div className="flex items-start gap-3 md:justify-start justify-center">
                 <Clock className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <div>
+                <div className="md:text-left text-center">
                   <p className="font-medium">Open Daily</p>
                   <p className="text-sm opacity-80">
-                    <span className="inline-block w-20">Morning:</span>8am-12pm
+                    <span className="md:inline-block hidden w-20">Morning:</span><span className="md:hidden">Morning: </span>8am-12pm
                   </p>
                   <p className="text-sm opacity-80">
-                    <span className="inline-block w-20">Afternoon:</span>5pm-7pm
+                    <span className="md:inline-block hidden w-20">Afternoon:</span><span className="md:hidden">Afternoon: </span>5pm-7pm
                   </p>
                   <p className="text-sm opacity-80">
-                    <span className="inline-block w-20">Evening:</span>7pm-9pm
+                    <span className="md:inline-block hidden w-20">Evening:</span><span className="md:hidden">Evening: </span>7pm-9pm
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-3">
+              <div className="flex items-start gap-3 md:justify-start justify-center">
                 <Phone className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <a href="tel:0490109334" className="hover:text-accent transition-colors">
+                <a href="tel:0490109334" className="hover:text-accent transition-colors md:text-left text-center">
                   <p className="font-medium">0490 109 334</p>
                   <p className="text-sm opacity-80">Call or text John Gill</p>
                 </a>
               </div>
 
-              <div className="flex items-start gap-3">
+              <div className="flex items-start gap-3 md:justify-start justify-center">
                 <Mail className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                <a href="mailto:info@northshorepickleballclub.org" className="hover:text-accent transition-colors">
+                <a href="mailto:info@northshorepickleballclub.org" className="hover:text-accent transition-colors md:text-left text-center">
                   <p className="text-sm break-all">info@northshorepickleballclub.org</p>
                 </a>
               </div>
@@ -145,28 +151,40 @@ export default function Footer() {
                   <p className="text-sm mt-3 opacity-90">Check your email for confirmation</p>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-3">
+                <form onSubmit={handleSubmit} className="space-y-3" aria-label="Newsletter subscription form">
+                  <label htmlFor="newsletter-email" className="sr-only">
+                    Email address for newsletter subscription
+                  </label>
                   <Input
+                    id="newsletter-email"
                     type="email"
                     placeholder="Enter your email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
+                    aria-required="true"
+                    aria-label="Email address"
                     className="bg-white/10 border-white/20 text-white placeholder:text-white/60 placeholder:italic"
                     data-testid="input-newsletter-email"
                   />
+                  <label htmlFor="newsletter-phone" className="sr-only">
+                    Phone number for SMS notifications (optional)
+                  </label>
                   <Input
+                    id="newsletter-phone"
                     type="tel"
                     placeholder="Phone number (optional)"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
+                    aria-label="Phone number (optional)"
                     className="bg-white/10 border-white/20 text-white placeholder:text-white/60 placeholder:italic"
                     data-testid="input-newsletter-phone"
                   />
                   <Button 
                     type="submit" 
-                    className="w-full bg-accent hover:bg-accent/90 text-accent-foreground hover-elevate active-elevate-2"
+                    className="w-full bg-accent hover:bg-accent/90 text-accent-foreground hover-elevate active-elevate-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                     data-testid="button-newsletter-subscribe"
+                    aria-label="Subscribe to newsletter"
                   >
                     Subscribe to Newsletter
                   </Button>
