@@ -136,12 +136,39 @@ export default function Footer() {
             </p>
             
             <div className="relative">
-              {/* Coming Soon - Newsletter */}
-              <div className="bg-accent/20 border-2 border-accent rounded-lg p-6 text-center">
-                <p className="text-accent font-semibold text-base">
-                  Newsletter sign-up coming soon
-                </p>
-              </div>
+              {subscribed ? (
+                <div className="bg-accent text-accent-foreground rounded-lg p-8 text-center">
+                  <h3 className="text-2xl font-bold mb-2">You're In!</h3>
+                  <p className="text-lg mb-1">Welcome to North Shore Pickleball Club</p>
+                  <p className="text-sm mt-3 opacity-90">Check your email for confirmation</p>
+                </div>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-3">
+                  <Input
+                    type="email"
+                    placeholder="Enter your email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    required
+                    className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
+                    data-testid="input-newsletter-email"
+                  />
+                  <Button 
+                    type="submit" 
+                    className="w-full bg-accent hover:bg-accent/90 text-accent-foreground hover-elevate active-elevate-2"
+                    data-testid="button-newsletter-subscribe"
+                  >
+                    Subscribe to Newsletter
+                  </Button>
+                </form>
+              )}
+            </div>
+
+            {/* Website Coming Soon Message */}
+            <div className="mt-8 pt-6 border-t border-white/10">
+              <p className="text-sm text-center opacity-70 italic">
+                Website Coming Soon — Stay Tuned!
+              </p>
             </div>
 
             <div className="mt-6">

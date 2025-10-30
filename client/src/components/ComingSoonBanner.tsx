@@ -6,7 +6,7 @@ export default function ComingSoonBanner() {
       <div className="max-w-6xl mx-auto flex items-center justify-center gap-3">
         <Sparkles className="w-5 h-5 md:w-6 md:h-6 animate-sparkle text-accent-foreground" />
         <p className="text-base md:text-lg font-heading font-bold tracking-wide">
-          Website Coming Soon — Stay Tuned!
+          Welcome To North Shore Pickleball Club
         </p>
         <Sparkles className="w-5 h-5 md:w-6 md:h-6 animate-sparkle text-accent-foreground" style={{ animationDelay: '1s' }} />
       </div>
