@@ -58,7 +58,9 @@ export async function onRequestPost(context: { request: Request; env: Env }) {
 
     // Get email HTML templates
     const welcomeEmailHTML = getSubscriberEmailHTML(email);
-    const ownerNotificationHTML = getOwnerNotificationHTML(email, subscriptionTime, welcomeEmailHTML);
+    // Extract body content only (remove DOCTYPE/html/head/body tags for safe embedding)
+    const welcomeEmailBodyContent = extractBodyContent(welcomeEmailHTML);
+    const ownerNotificationHTML = getOwnerNotificationHTML(email, subscriptionTime, welcomeEmailBodyContent);
 
     // Send welcome email to subscriber
     console.log('📤 Sending welcome email to:', email);
@@ -323,7 +325,18 @@ function getSubscriberEmailHTML(email: string): string {
   `;
 }
 
-function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTime: string, welcomeEmailHTML: string): string {
+// Extract body content from full HTML document to safely embed in another email
+function extractBodyContent(fullHTML: string): string {
+  // Remove DOCTYPE and html tags, extract content between <body> tags
+  const bodyMatch = fullHTML.match(/<body[^>]*>([\s\S]*)<\/body>/i);
+  if (bodyMatch && bodyMatch[1]) {
+    return bodyMatch[1].trim();
+  }
+  // Fallback: if no body tag found, return as-is (shouldn't happen)
+  return fullHTML.replace(/<!DOCTYPE[^>]*>/i, '').replace(/<html[^>]*>/i, '').replace(/<\/html>/i, '').replace(/<head>[\s\S]*?<\/head>/i, '').trim();
+}
+
+function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTime: string, welcomeEmailBodyContent: string): string {
   return `
 <!DOCTYPE html>
 <html lang="en">
@@ -368,8 +381,8 @@ function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTime: str
     </div>
     
     <!-- Welcome Email Copy -->
-    <div style="border: 2px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
-      ${welcomeEmailHTML}
+    <div style="border: 2px solid #e2e8f0; border-radius: 8px; overflow: hidden; background-color: #ffffff;">
+      ${welcomeEmailBodyContent}
     </div>
     
     <!-- Footer note -->

@@ -179,8 +179,8 @@ export default function Footer() {
         </div>
 
         {/* Full Website Coming Soon Message */}
-        <div className="mt-8 mb-4">
-          <p className="text-sm text-center opacity-70 italic animate-[pulse_3s_ease-in-out_infinite]">
+        <div className="mt-8 mb-4 -mx-8 px-8 md:-mx-16 md:px-16">
+          <p className="text-base md:text-lg text-center opacity-80 italic font-medium animate-[pulse_2s_ease-in-out_infinite]">
             Full website launching soon — Stay tuned!
           </p>
           {/* Temporary blank line */}
