@@ -1,0 +1,37 @@
+# security.txt - Security Policy for North Shore Pickleball Club
+# https://northshorepickleball.club/.well-known/security.txt
+
+Contact: mailto:info@northshorepickleballclub.org
+Expires: 2026-10-30T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://northshorepickleball.club/.well-known/security.txt
+
+# North Shore Pickleball Club Security Policy
+# We appreciate responsible disclosure of security vulnerabilities.
+
+# If you discover a security vulnerability, please:
+# 1. Email us at info@northshorepickleballclub.org
+# 2. Provide details of the vulnerability
+# 3. Allow us reasonable time to address the issue before public disclosure
+
+# We will acknowledge receipt within 48 hours and work to resolve critical issues promptly.
+
+# Our Commitment
+# - We take security seriously
+# - We appreciate the security community's efforts
+# - We will respond to security reports promptly and professionally
+
+# Scope
+# This policy applies to:
+# - northshorepickleball.club
+# - All associated subdomains
+# - API endpoints
+
+# Out of Scope
+# - Social engineering attacks
+# - Physical security issues
+# - Denial of service attacks
+# - Spam or email delivery issues
+
+# Thank you for helping keep North Shore Pickleball Club secure!
+

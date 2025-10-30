@@ -152,15 +152,15 @@ export default function Footer() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
-                    className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
+                    className="bg-white/10 border-white/20 text-white placeholder:text-white/60 placeholder:italic"
                     data-testid="input-newsletter-email"
                   />
                   <Input
                     type="tel"
-                    placeholder="Phone number (optional for SMS notifications)"
+                    placeholder="Phone number (optional)"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
+                    className="bg-white/10 border-white/20 text-white placeholder:text-white/60 placeholder:italic"
                     data-testid="input-newsletter-phone"
                   />
                   <Button 

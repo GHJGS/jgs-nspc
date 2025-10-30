@@ -5,11 +5,14 @@ import ClubFeaturesSection from "@/components/ClubFeaturesSection";
 import CoachingCertification from "@/components/CoachingCertification";
 import FeaturedArticleSection from "@/components/FeaturedArticleSection";
 import Footer from "@/components/Footer";
+import SchemaMarkup from "@/components/SchemaMarkup";
 import { ChevronRight } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background">
+    <>
+      <SchemaMarkup />
+      <div className="min-h-screen bg-background">
       <ComingSoonBanner />
       <HeroSection />
       <div className="pb-1 px-4 bg-background">
@@ -33,6 +36,7 @@ export default function Home() {
       <CoachingCertification />
       <FeaturedArticleSection />
       <Footer />
-    </div>
+      </div>
+    </>
   );
 }
