@@ -9,6 +9,7 @@ import { Resend } from 'resend';
 
 interface Env {
   RESEND_API_KEY: string;
+  BUSINESS_EMAIL?: string; // Optional: owner notification email (like GZG)
 }
 
 // Import email templates - we'll need to inline or import them
@@ -85,18 +86,30 @@ export async function onRequestPost(context: { request: Request; env: Env }) {
 
     console.log('✅ Subscriber email sent successfully:', subscriberResult.data?.id);
 
-    // Send notification to owner (don't fail if this fails)
-    try {
-      console.log('📤 Sending owner notification...');
-      await resend.emails.send({
-        from: 'NSPC Newsletter <nspcnewsletter@mail.northshorepickleballclub.org>',
-        to: 'info@mail.northshorepickleballclub.org',
-        subject: `New Newsletter Subscriber: ${email}`,
-        html: ownerNotificationHTML,
-      });
-      console.log('✅ Owner notification sent');
-    } catch (ownerError) {
-      console.warn('⚠️ Owner notification failed (non-blocking):', ownerError);
+    // Send notification to owner
+    // Sent FROM: info@mail.northshorepickleballclub.org
+    // Sent TO: nspcnewsletter@mail.northshorepickleballclub.org
+    console.log('📤 Sending owner notification...');
+    const ownerResult = await resend.emails.send({
+      from: 'North Shore Pickleball Club <info@mail.northshorepickleballclub.org>',
+      to: 'nspcnewsletter@mail.northshorepickleballclub.org',
+      subject: `New Newsletter Subscriber: ${email}`,
+      html: ownerNotificationHTML,
+    });
+    
+    console.log('✅ Owner email result:', {
+      success: !!ownerResult.data,
+      id: ownerResult.data?.id,
+      error: ownerResult.error
+    });
+
+    // Check for Resend API errors - log but don't fail (subscriber email already sent)
+    if (ownerResult.error) {
+      console.error('❌ Resend API Error (owner):', ownerResult.error);
+      console.warn('⚠️ Owner notification failed but subscriber email succeeded');
+      // Don't throw - subscriber email already sent successfully
+    } else {
+      console.log('✅ Owner notification sent successfully');
     }
 
     return new Response(
@@ -363,7 +376,7 @@ function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTime: str
     <div style="text-align: center; margin-top: 30px; padding: 20px;">
       <p style="color: #718096; font-size: 12px; margin: 0;">
         This is an automated notification from the North Shore Pickleball Club newsletter system.<br>
-        Sent to the club administrator at info@mail.northshorepickleballclub.org
+        Sent to nspcnewsletter@mail.northshorepickleballclub.org
       </p>
     </div>
   </div>
