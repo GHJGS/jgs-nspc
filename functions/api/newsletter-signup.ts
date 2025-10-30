@@ -89,12 +89,12 @@ export async function onRequestPost(context: { request: Request; env: Env }) {
     console.log('✅ Subscriber email sent successfully:', subscriberResult.data?.id);
 
     // Send notification to owner
-    // Sent FROM: info@mail.northshorepickleballclub.org
-    // Sent TO: nspcnewsletter@mail.northshorepickleballclub.org
+    // Sent FROM: info@mail.northshorepickleballclub.org (verified sending domain)
+    // Sent TO: nspcnewsletter@northshorepickleballclub.org (actual email inbox)
     console.log('📤 Sending owner notification...');
     const ownerResult = await resend.emails.send({
       from: 'North Shore Pickleball Club <info@mail.northshorepickleballclub.org>',
-      to: 'nspcnewsletter@mail.northshorepickleballclub.org',
+      to: 'nspcnewsletter@northshorepickleballclub.org',
       subject: `New Newsletter Subscriber: ${email}`,
       html: ownerNotificationHTML,
     });
@@ -110,7 +110,7 @@ export async function onRequestPost(context: { request: Request; env: Env }) {
       console.error('❌❌❌ Resend API Error (owner):', JSON.stringify(ownerResult.error, null, 2));
       console.error('❌ Owner email details:', {
         from: 'North Shore Pickleball Club <info@mail.northshorepickleballclub.org>',
-        to: 'nspcnewsletter@mail.northshorepickleballclub.org',
+        to: 'nspcnewsletter@northshorepickleballclub.org',
         subject: `New Newsletter Subscriber: ${email}`,
         errorType: ownerResult.error?.name,
         errorMessage: ownerResult.error?.message,
@@ -121,7 +121,7 @@ export async function onRequestPost(context: { request: Request; env: Env }) {
     } else {
       console.log('✅ Owner notification sent successfully');
       console.log('📧 Owner email ID:', ownerResult.data?.id);
-      console.log('📧 Owner email sent to: nspcnewsletter@mail.northshorepickleballclub.org');
+      console.log('📧 Owner email sent to: nspcnewsletter@northshorepickleballclub.org');
     }
 
     return new Response(
@@ -399,7 +399,7 @@ function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTime: str
     <div style="text-align: center; margin-top: 30px; padding: 20px;">
       <p style="color: #718096; font-size: 12px; margin: 0;">
         This is an automated notification from the North Shore Pickleball Club newsletter system.<br>
-        Sent to nspcnewsletter@mail.northshorepickleballclub.org
+        Sent to nspcnewsletter@northshorepickleballclub.org
       </p>
     </div>
   </div>
