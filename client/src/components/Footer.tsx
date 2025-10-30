@@ -7,6 +7,7 @@ import { useState, useEffect } from "react";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
   const [subscribed, setSubscribed] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -18,7 +19,7 @@ export default function Footer() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, phone: phone.trim() || undefined }),
       });
       
       const data = await response.json();
@@ -28,6 +29,7 @@ export default function Footer() {
         setTimeout(() => {
           setSubscribed(false);
           setEmail("");
+          setPhone("");
         }, 5000);
       } else {
         console.error('Subscription failed:', data.error);
@@ -152,6 +154,14 @@ export default function Footer() {
                     required
                     className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
                     data-testid="input-newsletter-email"
+                  />
+                  <Input
+                    type="tel"
+                    placeholder="Phone number (optional for SMS notifications)"
+                    value={phone}
+                    onChange={(e) => setPhone(e.target.value)}
+                    className="bg-white/10 border-white/20 text-white placeholder:text-white/60"
+                    data-testid="input-newsletter-phone"
                   />
                   <Button 
                     type="submit" 

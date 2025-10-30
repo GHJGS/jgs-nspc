@@ -19,7 +19,7 @@ export async function onRequestPost(context: { request: Request; env: Env }) {
   try {
     const { request, env } = context;
     const body = await request.json();
-    const { email } = body;
+    const { email, phone } = body;
 
     // Validate email
     if (!email || !email.includes('@')) {
@@ -56,11 +56,16 @@ export async function onRequestPost(context: { request: Request; env: Env }) {
       timeStyle: 'short'
     });
 
+    // Log phone number if provided (optional field)
+    if (phone) {
+      console.log('📱 Phone number provided:', phone);
+    }
+
     // Get email HTML templates
     const welcomeEmailHTML = getSubscriberEmailHTML(email);
     // Extract body content only (remove DOCTYPE/html/head/body tags for safe embedding)
     const welcomeEmailBodyContent = extractBodyContent(welcomeEmailHTML);
-    const ownerNotificationHTML = getOwnerNotificationHTML(email, subscriptionTime, welcomeEmailBodyContent);
+    const ownerNotificationHTML = getOwnerNotificationHTML(email, subscriptionTime, welcomeEmailBodyContent, phone);
 
     // Send welcome email to subscriber
     console.log('📤 Sending welcome email to:', email);
@@ -346,7 +351,7 @@ function extractBodyContent(fullHTML: string): string {
   return fullHTML.replace(/<!DOCTYPE[^>]*>/i, '').replace(/<html[^>]*>/i, '').replace(/<\/html>/i, '').replace(/<head>[\s\S]*?<\/head>/i, '').trim();
 }
 
-function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTime: string, welcomeEmailBodyContent: string): string {
+function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTime: string, welcomeEmailBodyContent: string, phone?: string): string {
   return `
 <!DOCTYPE html>
 <html lang="en">
@@ -368,6 +373,7 @@ function getOwnerNotificationHTML(subscriberEmail: string, subscriptionTime: str
           <h3 style="color: #002E5D; margin: 0 0 15px 0; font-size: 18px; font-weight: 600;">Subscriber Details</h3>
           <p style="margin: 5px 0; color: #4a5568; font-size: 15px;">
             <strong>Email:</strong> <a href="mailto:${subscriberEmail}" style="color: #09A3FF; text-decoration: none;">${subscriberEmail}</a><br>
+            ${phone ? `<strong>Phone:</strong> <a href="tel:${phone}" style="color: #09A3FF; text-decoration: none;">${phone}</a> (SMS notifications enabled)<br>` : ''}
             <strong>Subscription Time:</strong> ${subscriptionTime}<br>
             <strong>Source:</strong> North Shore Pickleball Club Website Newsletter Form
           </p>
