@@ -94,8 +94,8 @@ export default function Footer() {
           <div className="md:text-left text-center">
             <h4 className="text-xl font-heading font-bold mb-4">Visit & Play</h4>
             <div className="space-y-3">
-              <div className="flex items-start gap-3 md:justify-start justify-center">
-                <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+              <div className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
+                <MapPin className="w-5 h-5 text-accent flex-shrink-0" />
                 <div className="md:text-left text-center w-full">
                   <p className="font-medium">Warrimoo Oval Courts</p>
                   <p className="text-sm opacity-80">161 Warrimoo Avenue</p>
@@ -103,8 +103,8 @@ export default function Footer() {
                 </div>
               </div>
               
-              <div className="flex items-start gap-3 md:justify-start justify-center">
-                <Clock className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+              <div className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
+                <Clock className="w-5 h-5 text-accent flex-shrink-0" />
                 <div className="md:text-left text-center w-full">
                   <p className="font-medium">Open Daily</p>
                   <p className="text-sm opacity-80 text-center md:text-left">
@@ -119,16 +119,16 @@ export default function Footer() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-3 md:justify-start justify-center">
-                <Phone className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+              <div className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
+                <Phone className="w-5 h-5 text-accent flex-shrink-0" />
                 <a href="tel:0490109334" className="hover:text-accent transition-colors md:text-left text-center w-full">
                   <p className="font-medium">0490 109 334</p>
                   <p className="text-sm opacity-80">Call or text John Gill</p>
                 </a>
               </div>
 
-              <div className="flex items-start gap-3 md:justify-start justify-center">
-                <Mail className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+              <div className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
+                <Mail className="w-5 h-5 text-accent flex-shrink-0" />
                 <a href="mailto:info@northshorepickleballclub.org" className="hover:text-accent transition-colors md:text-left text-center w-full">
                   <p className="text-sm break-all">info@northshorepickleballclub.org</p>
                 </a>
