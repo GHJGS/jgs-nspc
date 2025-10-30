@@ -154,7 +154,7 @@ function getSubscriberEmailHTML(email: string): string {
   <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
     <!-- Pre-header text for email clients -->
     <div style="display: none; max-height: 0; overflow: hidden; mso-hide: all;">
-      Welcome to Sydney's fastest-growing pickleball community! Join 19.8 million players nationwide in America's hottest sport.
+      Welcome to Sydney's fastest-growing pickleball community! Join Australia's growing pickleball movement and millions of players worldwide.
     </div>
     
     <!-- Header with vibrant gradient -->
@@ -187,8 +187,11 @@ function getSubscriberEmailHTML(email: string): string {
         <h2 style="color: #002E5D; font-size: 28px; margin-bottom: 12px; font-weight: 700;">
           You're In! Let's Play Pickleball
         </h2>
-        <p style="color: #09A3FF; font-size: 18px; margin: 0; font-weight: 500;">
-          Join 19.8 Million Players in America's Fastest-Growing Sport!
+        <p style="color: #09A3FF; font-size: 17px; margin: 0 0 6px 0; font-weight: 500;">
+          Pickleball is exploding across Australia with record growth year after year!
+        </p>
+        <p style="color: #09A3FF; font-size: 17px; margin: 0; font-weight: 500;">
+          Join 19.8 Million Players Worldwide in the Fastest-Growing Sport!
         </p>
       </div>
       
