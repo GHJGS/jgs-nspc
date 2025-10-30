@@ -107,11 +107,21 @@ export async function onRequestPost(context: { request: Request; env: Env }) {
 
     // Check for Resend API errors - log but don't fail (subscriber email already sent)
     if (ownerResult.error) {
-      console.error('❌ Resend API Error (owner):', ownerResult.error);
+      console.error('❌❌❌ Resend API Error (owner):', JSON.stringify(ownerResult.error, null, 2));
+      console.error('❌ Owner email details:', {
+        from: 'North Shore Pickleball Club <info@mail.northshorepickleballclub.org>',
+        to: 'nspcnewsletter@mail.northshorepickleballclub.org',
+        subject: `New Newsletter Subscriber: ${email}`,
+        errorType: ownerResult.error?.name,
+        errorMessage: ownerResult.error?.message,
+        errorCode: ownerResult.error?.statusCode || ownerResult.error?.status
+      });
       console.warn('⚠️ Owner notification failed but subscriber email succeeded');
       // Don't throw - subscriber email already sent successfully
     } else {
       console.log('✅ Owner notification sent successfully');
+      console.log('📧 Owner email ID:', ownerResult.data?.id);
+      console.log('📧 Owner email sent to: nspcnewsletter@mail.northshorepickleballclub.org');
     }
 
     return new Response(
@@ -187,11 +197,8 @@ function getSubscriberEmailHTML(email: string): string {
         <h2 style="color: #002E5D; font-size: 28px; margin-bottom: 12px; font-weight: 700;">
           You're In! Let's Play Pickleball
         </h2>
-        <p style="color: #09A3FF; font-size: 17px; margin: 0 0 6px 0; font-weight: 500;">
-          Pickleball is exploding across Australia with record growth year after year!
-        </p>
-        <p style="color: #09A3FF; font-size: 17px; margin: 0; font-weight: 500;">
-          Join 19.8 Million Players Worldwide in the Fastest-Growing Sport!
+        <p style="color: #09A3FF; font-size: 17px; margin: 0; font-weight: 500; line-height: 1.6;">
+          Join 19.8 million players worldwide in the fastest-growing sport, also exploding across Australia with record growth year after year!
         </p>
       </div>
       
