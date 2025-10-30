@@ -164,13 +164,6 @@ export default function Footer() {
               )}
             </div>
 
-            {/* Website Coming Soon Message */}
-            <div className="mt-8 pt-6 border-t border-white/10">
-              <p className="text-sm text-center opacity-70 italic">
-                Website Coming Soon — Stay Tuned!
-              </p>
-            </div>
-
             <div className="mt-6">
               <a 
                 href="https://www.youtube.com/@AussieJohnG"
@@ -181,6 +174,13 @@ export default function Footer() {
                 <Youtube className="w-5 h-5" />
                 <span>Watch training videos</span>
               </a>
+            </div>
+
+            {/* Full Website Coming Soon Message */}
+            <div className="mt-8 pt-6 border-t border-white/10">
+              <p className="text-sm text-center opacity-70 italic">
+                Full website launching soon — Stay tuned!
+              </p>
             </div>
           </div>
         </div>

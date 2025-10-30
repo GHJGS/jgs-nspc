@@ -80,6 +80,12 @@ export async function registerRoutes(app: Express): Promise<Server> {
         error: subscriberEmailResult.error
       });
 
+      // Check for Resend API errors in response
+      if (subscriberEmailResult.error) {
+        console.error('❌ Resend API Error (subscriber):', subscriberEmailResult.error);
+        throw new Error(`Resend API error: ${JSON.stringify(subscriberEmailResult.error)}`);
+      }
+
       // Send notification to owner
       console.log('📤 Sending owner notification...');
       const ownerEmailResult = await resend.emails.send({
@@ -94,6 +100,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
         id: ownerEmailResult.data?.id,
         error: ownerEmailResult.error
       });
+
+      // Check for Resend API errors in response
+      if (ownerEmailResult.error) {
+        console.error('❌ Resend API Error (owner):', ownerEmailResult.error);
+        // Don't throw - subscriber email already sent, just log
+        console.warn('⚠️ Owner notification failed but subscriber email succeeded');
+      }
 
       console.log('Newsletter signup successful:', { 
         subscriber: email, 
