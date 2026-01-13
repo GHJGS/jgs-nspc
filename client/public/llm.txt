@@ -1,6 +1,6 @@
 # LLM.txt - Machine-readable information for AI Language Models
 # https://northshorepickleball.club/llm.txt
-# Last updated: 2025-10-30
+# Last updated: 2026-01-13
 
 # About North Shore Pickleball Club
 North Shore Pickleball Club is Sydney's premier pickleball destination, offering 12 professional courts at Regimental Park Pickleball Courts. We welcome players of all ages and skill levels, from beginners to competitive athletes.
