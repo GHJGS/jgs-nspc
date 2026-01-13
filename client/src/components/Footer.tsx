@@ -53,18 +53,15 @@ export default function Footer() {
                 className="transition-opacity hover:opacity-100 cursor-pointer"
                 aria-label="Visit North Shore Pickleball Club website"
               >
-                <picture>
-                  <source srcSet="/assets/NSPC%20LOGO%20-%20Transparent.webp" type="image/webp" />
-                  <img 
-                    src={nspcLogo} 
-                    alt="North Shore Pickleball Club Logo" 
-                    className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
-                    width="96"
-                    height="96"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </picture>
+                <img 
+                  src={nspcLogo} 
+                  alt="North Shore Pickleball Club Logo" 
+                  className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
+                  width="96"
+                  height="96"
+                  loading="lazy"
+                  decoding="async"
+                />
               </a>
               <a 
                 href="https://worldpickleballtournaments.com"
@@ -73,18 +70,15 @@ export default function Footer() {
                 className="transition-opacity hover:opacity-100"
                 aria-label="Visit World Pickleball Tournaments"
               >
-                <picture>
-                  <source srcSet="/assets/WPA%20LOGO%20-%20World%20Pickleball%20Association.webp" type="image/webp" />
-                  <img 
-                    src={wpaLogo} 
-                    alt="World Pickleball Association Logo" 
-                    className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
-                    width="96"
-                    height="96"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </picture>
+                <img 
+                  src={wpaLogo} 
+                  alt="World Pickleball Association Logo" 
+                  className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
+                  width="96"
+                  height="96"
+                  loading="lazy"
+                  decoding="async"
+                />
               </a>
             </div>
             <h3 className="text-2xl font-heading font-bold mb-3">
