@@ -1,5 +1,4 @@
 import express, { type Request, Response, NextFunction } from "express";
-import helmet from 'helmet';
 import { registerRoutes } from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
 
@@ -17,9 +16,7 @@ app.use(express.json({
 }));
 app.use(express.urlencoded({ extended: false }));
 
-// Security headers
-app.use(helmet());
-// Content Security Policy - minimal defaults (adjust for any external hosts you use)
+// Security headers (basic Content-Security-Policy)
 app.use((req, _res, next) => {
   _res.setHeader('Content-Security-Policy', "default-src 'self' 'unsafe-inline' data: https:; img-src 'self' data: https:; frame-ancestors 'none';");
   next();
