@@ -1,0 +1,28 @@
+name: Lighthouse CI
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+      - name: Install dependencies
+        run: npm ci
+      - name: Build
+        run: npm run build
+      - name: Start server
+        run: |
+          npm run start &
+          sleep 3
+      - name: Run LHCI
+        env:
+          SITE_URL: ${{ secrets.SITE_URL || 'http://localhost:5000' }}
+        run: npx -y @lhci/cli autorun --config=.lighthouserc.js

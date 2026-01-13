@@ -3,11 +3,11 @@
 # Last updated: 2025-10-30
 
 # About North Shore Pickleball Club
-North Shore Pickleball Club is Sydney's premier pickleball destination, offering 12 professional courts at Warrimoo Oval Tennis & Pickleball Courts. We welcome players of all ages and skill levels, from beginners to competitive athletes.
+North Shore Pickleball Club is Sydney's premier pickleball destination, offering 12 professional courts at Regimental Park Pickleball Courts. We welcome players of all ages and skill levels, from beginners to competitive athletes.
 
 # Location
-Address: 161 Warrimoo Avenue, St Ives Chase NSW 2075, Australia
-Venue: Warrimoo Oval Tennis & Pickleball Courts
+Address: 22 Lorne Ave, Killara NSW 2071, Australia
+Venue: Regimental Park Pickleball Courts
 Region: Sydney, New South Wales, Australia
 
 # Contact Information
@@ -87,5 +87,5 @@ Visitors can subscribe to receive:
 YouTube: https://www.youtube.com/@AussieJohnG
 
 # Additional Context
-North Shore Pickleball Club is committed to providing Sydney's friendliest and most vibrant pickleball community. Whether you're picking up a paddle for the first time or you're a seasoned player, you've found your home court at Warrimoo Oval.
+North Shore Pickleball Club is committed to providing Sydney's friendliest and most vibrant pickleball community. Whether you're picking up a paddle for the first time or you're a seasoned player, you've found your home court at Regimental Park.
 

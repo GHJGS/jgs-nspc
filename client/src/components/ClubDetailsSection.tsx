@@ -11,9 +11,9 @@ export default function ClubDetailsSection() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
           <InfoCard icon={MapPin} title="Location" testId="card-location">
-            <p className="font-medium">Warrimoo Oval Tennis & Pickleball Courts</p>
-            <p className="text-muted-foreground">161 Warrimoo Avenue, St Ives Chase</p>
-            <p className="text-muted-foreground">Sydney, NSW 2075, Australia</p>
+            <p className="font-medium">Regimental Park Pickleball Courts</p>
+            <p className="text-muted-foreground">22 Lorne Ave</p>
+            <p className="text-muted-foreground">Killara NSW 2071, Australia</p>
           </InfoCard>
 
           <InfoCard icon={Calendar} title="Schedule" testId="card-schedule">

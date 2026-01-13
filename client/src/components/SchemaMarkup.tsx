@@ -30,10 +30,10 @@ export default function SchemaMarkup() {
     "telephone": "+61490109334",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "161 Warrimoo Avenue",
-      "addressLocality": "St Ives Chase",
+      "streetAddress": "22 Lorne Ave",
+      "addressLocality": "Killara",
       "addressRegion": "NSW",
-      "postalCode": "2075",
+      "postalCode": "2071",
       "addressCountry": "AU"
     },
     "foundingDate": "2024",
@@ -76,10 +76,10 @@ export default function SchemaMarkup() {
     "email": "info@northshorepickleballclub.org",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "161 Warrimoo Avenue",
-      "addressLocality": "St Ives Chase",
+      "streetAddress": "22 Lorne Ave",
+      "addressLocality": "Killara",
       "addressRegion": "NSW",
-      "postalCode": "2075",
+      "postalCode": "2071",
       "addressCountry": "AU"
     },
     "geo": {
@@ -183,13 +183,13 @@ export default function SchemaMarkup() {
     "@context": "https://schema.org",
     "@type": "Place",
     "@id": `${baseUrl}#place`,
-    "name": "Warrimoo Oval Tennis & Pickleball Courts",
+    "name": "Regimental Park Pickleball Courts",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "161 Warrimoo Avenue",
-      "addressLocality": "St Ives Chase",
+      "streetAddress": "22 Lorne Ave",
+      "addressLocality": "Killara",
       "addressRegion": "NSW",
-      "postalCode": "2075",
+      "postalCode": "2071",
       "addressCountry": "AU"
     },
     "geo": {

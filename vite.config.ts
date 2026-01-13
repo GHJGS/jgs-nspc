@@ -1,10 +1,13 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
+import { visualizer } from 'rollup-plugin-visualizer';
 
 export default defineConfig({
   plugins: [
     react(),
+    // include bundle visualizer when ANALYZE=true is set in environment
+    ...(process.env.ANALYZE === 'true' ? [visualizer({ filename: 'dist/bundle-report.html', gzipSize: true })] : []),
   ],
   resolve: {
     alias: {

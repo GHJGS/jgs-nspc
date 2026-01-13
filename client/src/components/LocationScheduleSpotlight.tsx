@@ -14,9 +14,9 @@ export default function LocationScheduleSpotlight() {
               </div>
               <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">Find Us Here</h2>
               <div className="space-y-2">
-                <p className="text-xl font-medium">Warrimoo Oval Tennis & Pickleball Courts</p>
-                <p className="text-lg opacity-90">161 Warrimoo Avenue</p>
-                <p className="text-lg opacity-90">St Ives Chase, Sydney NSW 2075</p>
+                <p className="text-xl font-medium">Regimental Park Pickleball Courts</p>
+                <p className="text-lg opacity-90">22 Lorne Ave</p>
+                <p className="text-lg opacity-90">Killara, NSW 2071</p>
               </div>
               <div className="mt-6 space-y-3">
                 <a href="tel:0490109334" 

@@ -53,14 +53,18 @@ export default function Footer() {
                 className="transition-opacity hover:opacity-100 cursor-pointer"
                 aria-label="Visit North Shore Pickleball Club website"
               >
-                <img 
-                  src={nspcLogo} 
-                  alt="North Shore Pickleball Club Logo" 
-                  className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
-                  width="96"
-                  height="96"
-                  loading="lazy"
-                />
+                <picture>
+                  <source srcSet="/assets/NSPC%20LOGO%20-%20Transparent.webp" type="image/webp" />
+                  <img 
+                    src={nspcLogo} 
+                    alt="North Shore Pickleball Club Logo" 
+                    className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
+                    width="96"
+                    height="96"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </a>
               <a 
                 href="https://worldpickleballtournaments.com"
@@ -69,14 +73,18 @@ export default function Footer() {
                 className="transition-opacity hover:opacity-100"
                 aria-label="Visit World Pickleball Tournaments"
               >
-                <img 
-                  src={wpaLogo} 
-                  alt="World Pickleball Association Logo" 
-                  className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
-                  width="96"
-                  height="96"
-                  loading="lazy"
-                />
+                <picture>
+                  <source srcSet="/assets/WPA%20LOGO%20-%20World%20Pickleball%20Association.webp" type="image/webp" />
+                  <img 
+                    src={wpaLogo} 
+                    alt="World Pickleball Association Logo" 
+                    className="h-24 w-auto opacity-90 hover:opacity-100 transition-opacity"
+                    width="96"
+                    height="96"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </a>
             </div>
             <h3 className="text-2xl font-heading font-bold mb-3">
@@ -97,9 +105,9 @@ export default function Footer() {
               <div className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
                 <MapPin className="w-5 h-5 text-accent flex-shrink-0" />
                 <div className="md:text-left text-center w-full">
-                  <p className="font-medium">Warrimoo Oval Courts</p>
-                  <p className="text-sm opacity-80">161 Warrimoo Avenue</p>
-                  <p className="text-sm opacity-80">St Ives Chase NSW 2075</p>
+                  <p className="font-medium">Regimental Park Pickleball Courts</p>
+                  <p className="text-sm opacity-80">22 Lorne Ave</p>
+                  <p className="text-sm opacity-80">Killara NSW 2071</p>
                 </div>
               </div>
               

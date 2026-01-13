@@ -14,16 +14,20 @@ export default function HeroSection() {
               className="inline-block cursor-pointer"
               aria-label="Visit North Shore Pickleball Club website"
             >
-              <img 
-                src={nspcLogo} 
-                alt="North Shore Pickleball Club Logo" 
-                className="w-48 md:w-56 lg:w-64 mx-auto lg:mx-0 mb-6 animate-slide-up hover:scale-105 transition-transform"
-                data-testid="img-nspc-logo"
-                width="256"
-                height="256"
-                fetchPriority="high"
-                loading="eager"
-              />
+              <picture>
+                <source srcSet="/assets/NSPC%20LOGO%20-%20Transparent.webp" type="image/webp" />
+                <img 
+                  src={nspcLogo} 
+                  alt="North Shore Pickleball Club Logo" 
+                  className="w-48 md:w-56 lg:w-64 mx-auto lg:mx-0 mb-6 animate-slide-up hover:scale-105 transition-transform"
+                  data-testid="img-nspc-logo"
+                  width="256"
+                  height="256"
+                  fetchPriority="high"
+                  loading="eager"
+                  decoding="async"
+                />
+              </picture>
             </a>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-foreground mb-4 animate-slide-up" 
                 style={{ animationDelay: '0.2s' }}

@@ -274,9 +274,9 @@ function getSubscriberEmailHTML(email: string): string {
             <div style="border-left: 4px solid #09A3FF; padding-left: 15px;">
               <h4 style="color: #002E5D; margin: 0 0 5px 0; font-size: 16px;">📍 Location</h4>
               <p style="color: #4a5568; margin: 0; font-size: 14px; line-height: 1.5;">
-                Warrimoo Oval Courts<br>
-                161 Warrimoo Avenue<br>
-                St Ives Chase NSW 2075
+                Regimental Park Pickleball Courts<br>
+                22 Lorne Ave<br>
+                Killara NSW 2071
               </p>
             </div>
           </td>
